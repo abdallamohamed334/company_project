@@ -159,3 +159,17 @@
 [2025-08-30T10:20:07.246+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:20:07.246+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2025-08-30T10:20:07.283+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:20:07.283+0000] {dag.py:3954} INFO - Setting next_dagrun for talabat_pipeline to 2025-08-30 00:00:00+00:00, run_after=2025-08-31 00:00:00+00:00
 [2025-08-30T10:20:07.328+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/talabat_pipeline.py took 0.280 seconds
+[2025-08-30T10:20:38.092+0000] {processor.py:161} INFO - Started process (PID=430) to work on /opt/airflow/dags/talabat_pipeline.py
+[2025-08-30T10:20:38.109+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/talabat_pipeline.py for tasks to queue
+[2025-08-30T10:20:38.118+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:20:38.116+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/talabat_pipeline.py
+[2025-08-30T10:20:38.295+0000] {processor.py:840} INFO - DAG(s) 'talabat_pipeline' retrieved from /opt/airflow/dags/talabat_pipeline.py
+[2025-08-30T10:20:38.830+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:20:38.827+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-30T10:20:39.318+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:20:39.317+0000] {dag.py:3954} INFO - Setting next_dagrun for talabat_pipeline to 2025-08-30 00:00:00+00:00, run_after=2025-08-31 00:00:00+00:00
+[2025-08-30T10:20:39.849+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/talabat_pipeline.py took 1.789 seconds
+[2025-08-30T10:21:10.630+0000] {processor.py:161} INFO - Started process (PID=443) to work on /opt/airflow/dags/talabat_pipeline.py
+[2025-08-30T10:21:10.642+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/talabat_pipeline.py for tasks to queue
+[2025-08-30T10:21:10.652+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:21:10.651+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/talabat_pipeline.py
+[2025-08-30T10:21:10.718+0000] {processor.py:840} INFO - DAG(s) 'talabat_pipeline' retrieved from /opt/airflow/dags/talabat_pipeline.py
+[2025-08-30T10:21:10.786+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:21:10.786+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-30T10:21:10.830+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:21:10.830+0000] {dag.py:3954} INFO - Setting next_dagrun for talabat_pipeline to 2025-08-30 00:00:00+00:00, run_after=2025-08-31 00:00:00+00:00
+[2025-08-30T10:21:10.865+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/talabat_pipeline.py took 0.293 seconds

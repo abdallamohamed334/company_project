@@ -159,3 +159,17 @@
 [2025-08-30T10:20:07.579+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:20:07.578+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2025-08-30T10:20:07.619+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:20:07.618+0000] {dag.py:3954} INFO - Setting next_dagrun for ingest_data_dag to None, run_after=None
 [2025-08-30T10:20:07.694+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ingest_data_dag.py took 0.237 seconds
+[2025-08-30T10:20:38.184+0000] {processor.py:161} INFO - Started process (PID=433) to work on /opt/airflow/dags/ingest_data_dag.py
+[2025-08-30T10:20:38.192+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ingest_data_dag.py for tasks to queue
+[2025-08-30T10:20:38.205+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:20:38.204+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_data_dag.py
+[2025-08-30T10:20:38.473+0000] {processor.py:840} INFO - DAG(s) 'ingest_data_dag' retrieved from /opt/airflow/dags/ingest_data_dag.py
+[2025-08-30T10:20:38.782+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:20:38.781+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-30T10:20:39.091+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:20:39.090+0000] {dag.py:3954} INFO - Setting next_dagrun for ingest_data_dag to None, run_after=None
+[2025-08-30T10:20:39.386+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ingest_data_dag.py took 1.253 seconds
+[2025-08-30T10:21:09.971+0000] {processor.py:161} INFO - Started process (PID=440) to work on /opt/airflow/dags/ingest_data_dag.py
+[2025-08-30T10:21:09.978+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ingest_data_dag.py for tasks to queue
+[2025-08-30T10:21:09.995+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:21:09.993+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/ingest_data_dag.py
+[2025-08-30T10:21:10.142+0000] {processor.py:840} INFO - DAG(s) 'ingest_data_dag' retrieved from /opt/airflow/dags/ingest_data_dag.py
+[2025-08-30T10:21:10.409+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:21:10.408+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-08-30T10:21:10.502+0000] {logging_mixin.py:188} INFO - [2025-08-30T10:21:10.500+0000] {dag.py:3954} INFO - Setting next_dagrun for ingest_data_dag to None, run_after=None
+[2025-08-30T10:21:10.615+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ingest_data_dag.py took 0.708 seconds

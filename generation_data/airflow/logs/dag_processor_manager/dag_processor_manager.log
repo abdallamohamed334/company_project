@@ -3195,3 +3195,228 @@ File Path                              PID    Runtime      # DAGs    # Errors  L
 /opt/airflow/dags/ingest_data_dag.py                            1           0  0.24s           2025-08-29T08:31:24
 ================================================================================
 [2025-08-29T08:31:54.272+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15
+[2025-08-30T10:07:55.130+0000] {manager.py:470} INFO - Processing files using up to 2 processes at a time 
+[2025-08-30T10:07:55.158+0000] {manager.py:471} INFO - Process each file at most once every 30 seconds
+[2025-08-30T10:07:55.168+0000] {manager.py:472} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2025-08-30T10:07:55.173+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2025-08-30T10:07:55.545+0000] {manager.py:740} INFO - There are 2 files in /opt/airflow/dags
+[2025-08-30T10:08:08.229+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/ingest_data_dag.py     184  4.89s             0           0
+/opt/airflow/dags/talabat_pipeline.py    181  10.66s            0           0
+================================================================================
+[2025-08-30T10:08:40.517+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  14.79s          2025-08-30T10:08:11
+/opt/airflow/dags/ingest_data_dag.py                            1           0  8.23s           2025-08-30T10:08:10
+================================================================================
+[2025-08-30T10:09:10.606+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/ingest_data_dag.py                            1           0  4.26s           2025-08-30T10:08:47
+/opt/airflow/dags/talabat_pipeline.py                           1           0  4.03s           2025-08-30T10:08:47
+================================================================================
+[2025-08-30T10:09:40.801+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  1.65s           2025-08-30T10:09:19
+/opt/airflow/dags/ingest_data_dag.py                            1           0  1.33s           2025-08-30T10:09:19
+================================================================================
+[2025-08-30T10:10:10.996+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  2.35s           2025-08-30T10:09:52
+/opt/airflow/dags/ingest_data_dag.py                            1           0  2.23s           2025-08-30T10:09:52
+================================================================================
+[2025-08-30T10:10:41.779+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  1.60s           2025-08-30T10:10:24
+/opt/airflow/dags/ingest_data_dag.py                            1           0  1.46s           2025-08-30T10:10:24
+================================================================================
+[2025-08-30T10:11:11.968+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/ingest_data_dag.py                            1           0  4.18s           2025-08-30T10:10:58
+/opt/airflow/dags/talabat_pipeline.py                           1           0  4.05s           2025-08-30T10:10:58
+================================================================================
+[2025-08-30T10:11:42.192+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/ingest_data_dag.py                            1           0  0.97s           2025-08-30T10:11:30
+/opt/airflow/dags/talabat_pipeline.py                           1           0  0.96s           2025-08-30T10:11:29
+================================================================================
+[2025-08-30T10:12:12.473+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  2.91s           2025-08-30T10:12:03
+/opt/airflow/dags/ingest_data_dag.py                            1           0  2.86s           2025-08-30T10:12:03
+================================================================================
+[2025-08-30T10:12:42.751+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  0.75s           2025-08-30T10:12:34
+/opt/airflow/dags/ingest_data_dag.py                            1           0  0.59s           2025-08-30T10:12:34
+================================================================================
+[2025-08-30T10:12:55.475+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2025-08-30T10:12:55.844+0000] {manager.py:740} INFO - There are 2 files in /opt/airflow/dags
+[2025-08-30T10:13:12.833+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  1.23s           2025-08-30T10:13:06
+/opt/airflow/dags/ingest_data_dag.py                            1           0  1.03s           2025-08-30T10:13:06
+================================================================================
+[2025-08-30T10:13:43.256+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  0.73s           2025-08-30T10:13:38
+/opt/airflow/dags/ingest_data_dag.py                            1           0  0.60s           2025-08-30T10:13:38
+================================================================================
+[2025-08-30T10:14:13.406+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  1.44s           2025-08-30T10:14:10
+/opt/airflow/dags/ingest_data_dag.py                            1           0  1.24s           2025-08-30T10:14:10
+================================================================================
+[2025-08-30T10:14:43.418+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  0.50s           2025-08-30T10:14:41
+/opt/airflow/dags/ingest_data_dag.py                            1           0  0.42s           2025-08-30T10:14:41
+================================================================================
+[2025-08-30T10:15:14.050+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  0.43s           2025-08-30T10:15:12
+/opt/airflow/dags/ingest_data_dag.py                            1           0  0.38s           2025-08-30T10:15:12
+================================================================================
+[2025-08-30T10:15:44.208+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  0.70s           2025-08-30T10:15:43
+/opt/airflow/dags/ingest_data_dag.py                            1           0  0.64s           2025-08-30T10:15:43
+================================================================================
+[2025-08-30T10:16:14.479+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py    350  1.06s             1           0  0.70s           2025-08-30T10:15:43
+/opt/airflow/dags/ingest_data_dag.py     353  1.03s             1           0  0.64s           2025-08-30T10:15:43
+================================================================================
+[2025-08-30T10:16:45.539+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py    360  0.10s             1           0  1.29s           2025-08-30T10:16:14
+/opt/airflow/dags/ingest_data_dag.py     363  0.02s             1           0  1.22s           2025-08-30T10:16:14
+================================================================================
+[2025-08-30T10:17:16.255+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  1.23s           2025-08-30T10:16:46
+/opt/airflow/dags/ingest_data_dag.py                            1           0  1.13s           2025-08-30T10:16:46
+================================================================================
+[2025-08-30T10:17:46.430+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  1.55s           2025-08-30T10:17:18
+/opt/airflow/dags/ingest_data_dag.py                            1           0  1.37s           2025-08-30T10:17:18
+================================================================================
+[2025-08-30T10:17:55.912+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2025-08-30T10:17:55.980+0000] {manager.py:740} INFO - There are 2 files in /opt/airflow/dags
+[2025-08-30T10:18:17.387+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  0.35s           2025-08-30T10:17:49
+/opt/airflow/dags/ingest_data_dag.py                            1           0  0.28s           2025-08-30T10:17:49
+================================================================================
+[2025-08-30T10:18:47.471+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  0.67s           2025-08-30T10:18:21
+/opt/airflow/dags/ingest_data_dag.py                            1           0  0.52s           2025-08-30T10:18:20
+================================================================================
+[2025-08-30T10:19:18.260+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/ingest_data_dag.py                            1           0  7.50s           2025-08-30T10:19:05
+/opt/airflow/dags/talabat_pipeline.py                           1           0  6.53s           2025-08-30T10:19:03
+================================================================================
+[2025-08-30T10:19:49.101+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/talabat_pipeline.py                           1           0  1.79s           2025-08-30T10:19:36
+/opt/airflow/dags/ingest_data_dag.py                            1           0  1.40s           2025-08-30T10:19:37
+================================================================================
