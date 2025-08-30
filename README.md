@@ -47,7 +47,3 @@ This project demonstrates the construction of a scalable and robust data pipelin
 
 ## Getting Started
 
-### 1. **Clone the Repository**
-```bash
-git clone https://github.com/yourusername/real-time-data-pipeline.git
-cd real-time-data-pipeline
