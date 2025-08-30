@@ -1,0 +1,33 @@
+version: "3.7"
+services:
+  superset:
+    image: apache/superset:latest
+    container_name: superset_app
+    ports:
+      - "8088:8088"
+    environment:
+      - SUPERSET_LOAD_EXAMPLES=yes
+      - SUPERSET_SECRET_KEY=thisISaSECRET_1234
+      - DATABASE_URL=postgresql+psycopg2://superset:superset@db:5432/superset
+    depends_on:
+      - db
+    restart: always
+    volumes:
+      - superset_home:/app/superset_home
+
+  db:
+    image: postgres:13
+    container_name: superset_db
+    environment:
+      POSTGRES_DB: superset
+      POSTGRES_USER: superset
+      POSTGRES_PASSWORD: superset
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: always
+
+volumes:
+  superset_home:
+  pgdata:

@@ -1,0 +1,35 @@
+[2025-08-29T08:09:06.468+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-29T08:09:06.571+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: talabat_pipeline.run_orders_topic manual__2025-08-29T08:08:37.507596+00:00 [queued]>
+[2025-08-29T08:09:06.602+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: talabat_pipeline.run_orders_topic manual__2025-08-29T08:08:37.507596+00:00 [queued]>
+[2025-08-29T08:09:06.603+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-08-29T08:09:06.639+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): run_orders_topic> on 2025-08-29 08:08:37.507596+00:00
+[2025-08-29T08:09:06.672+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'talabat_pipeline', 'run_orders_topic', 'manual__2025-08-29T08:08:37.507596+00:00', '--job-id', '159', '--raw', '--subdir', 'DAGS_FOLDER/talabat_pipeline.py', '--cfg-path', '/tmp/tmpd26_62u7']
+[2025-08-29T08:09:06.684+0000] {standard_task_runner.py:91} INFO - Job 159: Subtask run_orders_topic
+[2025-08-29T08:09:06.694+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=771) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-08-29T08:09:06.697+0000] {standard_task_runner.py:63} INFO - Started process 772 to run task
+[2025-08-29T08:09:06.830+0000] {task_command.py:426} INFO - Running <TaskInstance: talabat_pipeline.run_orders_topic manual__2025-08-29T08:08:37.507596+00:00 [running]> on host 3b6a2895a43f
+[2025-08-29T08:09:07.813+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='talabat_pipeline' AIRFLOW_CTX_TASK_ID='run_orders_topic' AIRFLOW_CTX_EXECUTION_DATE='2025-08-29T08:08:37.507596+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-29T08:08:37.507596+00:00'
+[2025-08-29T08:09:07.829+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-29T08:09:07.996+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-08-29T08:09:08.003+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/produce_data/order_topic_prod.py']
+[2025-08-29T08:09:08.091+0000] {subprocess.py:86} INFO - Output:
+[2025-08-29T08:09:12.361+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR7697
+[2025-08-29T08:09:12.365+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR4707
+[2025-08-29T08:09:12.366+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR2994
+[2025-08-29T08:09:12.371+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR3450
+[2025-08-29T08:09:12.373+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR7775
+[2025-08-29T08:09:12.374+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR1965
+[2025-08-29T08:09:12.378+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR8815
+[2025-08-29T08:09:12.381+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR7868
+[2025-08-29T08:09:12.383+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR3810
+[2025-08-29T08:09:12.388+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR9877
+[2025-08-29T08:09:12.390+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR7304
+[2025-08-29T08:09:12.392+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR8004
+[2025-08-29T08:09:12.393+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR2240
+[2025-08-29T08:09:12.395+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR8991
+[2025-08-29T08:09:12.396+0000] {subprocess.py:93} INFO - ✅ Sent orders: USR9097
+[2025-08-29T08:09:12.552+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-08-29T08:09:12.555+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-29T08:09:12.642+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=talabat_pipeline, task_id=run_orders_topic, run_id=manual__2025-08-29T08:08:37.507596+00:00, execution_date=20250829T080837, start_date=20250829T080906, end_date=20250829T080912
+[2025-08-29T08:09:12.735+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-08-29T08:09:12.771+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

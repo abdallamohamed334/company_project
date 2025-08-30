@@ -1,0 +1,473 @@
+[
+    {
+        "order_id": "ORD52905",
+        "user_id": "USR8360",
+        "restaurant_id": "RES582",
+        "status": "CANCELLED",
+        "created_at": "2025-08-19T06:54:35.318406",
+        "delivered_at": "2025-08-19T07:23:35.318406",
+        "amount": 419.15,
+        "currency": "EGP",
+        "payment_method": "cash",
+        "items": [
+            {
+                "item_id": "ITM609",
+                "name": "dinner",
+                "quantity": 2,
+                "price": 58.59
+            },
+            {
+                "item_id": "ITM238",
+                "name": "after",
+                "quantity": 3,
+                "price": 71.6
+            },
+            {
+                "item_id": "ITM739",
+                "name": "age",
+                "quantity": 1,
+                "price": 28.35
+            },
+            {
+                "item_id": "ITM677",
+                "name": "wonder",
+                "quantity": 2,
+                "price": 72.56
+            }
+        ],
+        "delivery_address": "120 Cox Turnpike Apt. 688\nBranchhaven, WV 73245",
+        "notes": "Leave at the door"
+    },
+    {
+        "order_id": "ORD55232",
+        "user_id": "USR3179",
+        "restaurant_id": "RES955",
+        "status": "PLACED",
+        "created_at": "2025-08-03T22:16:48.511988",
+        "delivered_at": "2025-08-03T23:34:48.511988",
+        "amount": 282.67,
+        "currency": "EGP",
+        "payment_method": "wallet",
+        "items": [
+            {
+                "item_id": "ITM708",
+                "name": "occur",
+                "quantity": 2,
+                "price": 73.81
+            },
+            {
+                "item_id": "ITM873",
+                "name": "meeting",
+                "quantity": 1,
+                "price": 35.12
+            },
+            {
+                "item_id": "ITM720",
+                "name": "security",
+                "quantity": 1,
+                "price": 23.18
+            }
+        ],
+        "delivery_address": "131 Cabrera Cliff\nKellyville, DE 95145",
+        "notes": "Extra spicy"
+    },
+    {
+        "order_id": "ORD62345",
+        "user_id": "USR1518",
+        "restaurant_id": "RES443",
+        "status": "CANCELLED",
+        "created_at": "2025-08-19T16:26:42.145561",
+        "delivered_at": "2025-08-19T16:56:42.145561",
+        "amount": 210.91,
+        "currency": "EGP",
+        "payment_method": "wallet",
+        "items": [
+            {
+                "item_id": "ITM630",
+                "name": "wish",
+                "quantity": 3,
+                "price": 86.56
+            }
+        ],
+        "delivery_address": "340 Braun Passage Suite 824\nThomasland, MH 71207",
+        "notes": "No onions please"
+    },
+    {
+        "order_id": "ORD69412",
+        "user_id": "USR5812",
+        "restaurant_id": "RES870",
+        "status": "PLACED",
+        "created_at": "2025-08-25T20:02:17.578229",
+        "delivered_at": "2025-08-25T21:27:17.578229",
+        "amount": 57.64,
+        "currency": "EGP",
+        "payment_method": "credit_card",
+        "items": [
+            {
+                "item_id": "ITM772",
+                "name": "thank",
+                "quantity": 1,
+                "price": 57.24
+            },
+            {
+                "item_id": "ITM438",
+                "name": "training",
+                "quantity": 1,
+                "price": 92.07
+            },
+            {
+                "item_id": "ITM447",
+                "name": "ground",
+                "quantity": 1,
+                "price": 39.51
+            },
+            {
+                "item_id": "ITM528",
+                "name": "decide",
+                "quantity": 3,
+                "price": 26.99
+            },
+            {
+                "item_id": "ITM997",
+                "name": "language",
+                "quantity": 1,
+                "price": 49.88
+            }
+        ],
+        "delivery_address": "08799 Renee Mills\nWest Darren, CO 76768",
+        "notes": "No onions please"
+    },
+    {
+        "order_id": "ORD45205",
+        "user_id": "USR2706",
+        "restaurant_id": "RES561",
+        "status": "PLACED",
+        "created_at": "2025-08-17T10:29:08.886633",
+        "delivered_at": "2025-08-17T10:53:08.886633",
+        "amount": 446.94,
+        "currency": "EGP",
+        "payment_method": "cash",
+        "items": [
+            {
+                "item_id": "ITM121",
+                "name": "or",
+                "quantity": 3,
+                "price": 23.21
+            }
+        ],
+        "delivery_address": "533 William Greens Suite 242\nMontoyastad, WY 30716",
+        "notes": "No onions please"
+    },
+    {
+        "order_id": "ORD42949",
+        "user_id": "USR3326",
+        "restaurant_id": "RES367",
+        "status": "DELIVERED",
+        "created_at": "2025-08-02T04:45:39.371266",
+        "delivered_at": "2025-08-02T05:35:39.371266",
+        "amount": 390.19,
+        "currency": "EGP",
+        "payment_method": "wallet",
+        "items": [
+            {
+                "item_id": "ITM464",
+                "name": "hair",
+                "quantity": 1,
+                "price": 48.21
+            }
+        ],
+        "delivery_address": "5741 Kerr Flats\nNew Meganmouth, DE 75908",
+        "notes": "Extra spicy"
+    },
+    {
+        "order_id": "ORD21360",
+        "user_id": "USR2301",
+        "restaurant_id": "RES610",
+        "status": "OUT_FOR_DELIVERY",
+        "created_at": "2025-08-09T19:00:32.705356",
+        "delivered_at": "2025-08-09T20:27:32.705356",
+        "amount": 301.0,
+        "currency": "EGP",
+        "payment_method": "credit_card",
+        "items": [
+            {
+                "item_id": "ITM137",
+                "name": "now",
+                "quantity": 2,
+                "price": 15.45
+            },
+            {
+                "item_id": "ITM349",
+                "name": "say",
+                "quantity": 2,
+                "price": 27.25
+            },
+            {
+                "item_id": "ITM587",
+                "name": "during",
+                "quantity": 2,
+                "price": 81.83
+            },
+            {
+                "item_id": "ITM297",
+                "name": "tonight",
+                "quantity": 3,
+                "price": 24.35
+            },
+            {
+                "item_id": "ITM726",
+                "name": "free",
+                "quantity": 1,
+                "price": 84.16
+            }
+        ],
+        "delivery_address": "564 Parker Islands Suite 692\nBergshire, SD 67512",
+        "notes": "Extra spicy"
+    },
+    {
+        "order_id": "ORD16888",
+        "user_id": "USR9330",
+        "restaurant_id": "RES796",
+        "status": "CANCELLED",
+        "created_at": "2025-08-21T19:17:36.379766",
+        "delivered_at": "2025-08-21T19:58:36.379766",
+        "amount": 179.84,
+        "currency": "EGP",
+        "payment_method": "credit_card",
+        "items": [
+            {
+                "item_id": "ITM205",
+                "name": "exist",
+                "quantity": 3,
+                "price": 10.57
+            }
+        ],
+        "delivery_address": "321 Thomas Prairie\nDunnberg, PR 85447",
+        "notes": "Extra spicy"
+    },
+    {
+        "order_id": "ORD77308",
+        "user_id": "USR4154",
+        "restaurant_id": "RES519",
+        "status": "DELIVERED",
+        "created_at": "2025-08-09T02:43:47.540720",
+        "delivered_at": "2025-08-09T03:51:47.540720",
+        "amount": 269.31,
+        "currency": "EGP",
+        "payment_method": "credit_card",
+        "items": [
+            {
+                "item_id": "ITM379",
+                "name": "discover",
+                "quantity": 2,
+                "price": 83.68
+            },
+            {
+                "item_id": "ITM790",
+                "name": "detail",
+                "quantity": 2,
+                "price": 57.07
+            },
+            {
+                "item_id": "ITM875",
+                "name": "return",
+                "quantity": 3,
+                "price": 46.24
+            }
+        ],
+        "delivery_address": "18196 Joseph Points\nMichaelville, IA 99931",
+        "notes": "Extra spicy"
+    },
+    {
+        "order_id": "ORD99703",
+        "user_id": "USR4059",
+        "restaurant_id": "RES237",
+        "status": "CANCELLED",
+        "created_at": "2025-08-29T02:00:59.352656",
+        "delivered_at": "2025-08-29T03:04:59.352656",
+        "amount": 475.58,
+        "currency": "EGP",
+        "payment_method": "wallet",
+        "items": [
+            {
+                "item_id": "ITM715",
+                "name": "resource",
+                "quantity": 1,
+                "price": 93.2
+            },
+            {
+                "item_id": "ITM845",
+                "name": "article",
+                "quantity": 1,
+                "price": 94.4
+            }
+        ],
+        "delivery_address": "117 Michael Lock\nLake Felicia, MD 05577",
+        "notes": "Leave at the door"
+    },
+    {
+        "order_id": "ORD23355",
+        "user_id": "USR2291",
+        "restaurant_id": "RES555",
+        "status": "DELIVERED",
+        "created_at": "2025-08-10T07:52:28.235289",
+        "delivered_at": "2025-08-10T08:50:28.235289",
+        "amount": 428.34,
+        "currency": "EGP",
+        "payment_method": "cash",
+        "items": [
+            {
+                "item_id": "ITM371",
+                "name": "factor",
+                "quantity": 1,
+                "price": 81.46
+            },
+            {
+                "item_id": "ITM628",
+                "name": "report",
+                "quantity": 2,
+                "price": 92.89
+            },
+            {
+                "item_id": "ITM719",
+                "name": "brother",
+                "quantity": 2,
+                "price": 52.57
+            },
+            {
+                "item_id": "ITM303",
+                "name": "kind",
+                "quantity": 3,
+                "price": 69.26
+            }
+        ],
+        "delivery_address": "915 Benjamin Forge\nDianaberg, ID 48509",
+        "notes": "Leave at the door"
+    },
+    {
+        "order_id": "ORD79389",
+        "user_id": "USR2371",
+        "restaurant_id": "RES275",
+        "status": "OUT_FOR_DELIVERY",
+        "created_at": "2025-08-01T08:57:07.798947",
+        "delivered_at": "2025-08-01T09:29:07.798947",
+        "amount": 357.51,
+        "currency": "EGP",
+        "payment_method": "cash",
+        "items": [
+            {
+                "item_id": "ITM716",
+                "name": "sense",
+                "quantity": 3,
+                "price": 28.09
+            },
+            {
+                "item_id": "ITM243",
+                "name": "would",
+                "quantity": 3,
+                "price": 54.48
+            }
+        ],
+        "delivery_address": "6749 Sabrina Mews Apt. 399\nPadillaview, NH 03039",
+        "notes": "No onions please"
+    },
+    {
+        "order_id": "ORD46282",
+        "user_id": "USR9014",
+        "restaurant_id": "RES539",
+        "status": "OUT_FOR_DELIVERY",
+        "created_at": "2025-08-25T18:20:29.574122",
+        "delivered_at": "2025-08-25T19:12:29.574122",
+        "amount": 161.99,
+        "currency": "EGP",
+        "payment_method": "credit_card",
+        "items": [
+            {
+                "item_id": "ITM315",
+                "name": "health",
+                "quantity": 3,
+                "price": 92.06
+            },
+            {
+                "item_id": "ITM726",
+                "name": "often",
+                "quantity": 3,
+                "price": 35.13
+            }
+        ],
+        "delivery_address": "Unit 4085 Box 7430\nDPO AE 32654",
+        "notes": "Leave at the door"
+    },
+    {
+        "order_id": "ORD35166",
+        "user_id": "USR9881",
+        "restaurant_id": "RES246",
+        "status": "OUT_FOR_DELIVERY",
+        "created_at": "2025-08-24T11:21:27.800376",
+        "delivered_at": "2025-08-24T11:44:27.800376",
+        "amount": 373.52,
+        "currency": "EGP",
+        "payment_method": "cash",
+        "items": [
+            {
+                "item_id": "ITM441",
+                "name": "record",
+                "quantity": 2,
+                "price": 41.43
+            },
+            {
+                "item_id": "ITM904",
+                "name": "health",
+                "quantity": 1,
+                "price": 73.78
+            },
+            {
+                "item_id": "ITM118",
+                "name": "poor",
+                "quantity": 3,
+                "price": 57.93
+            },
+            {
+                "item_id": "ITM237",
+                "name": "term",
+                "quantity": 1,
+                "price": 69.75
+            }
+        ],
+        "delivery_address": "02194 Crystal Summit Apt. 517\nPort Jessicaport, MD 99284",
+        "notes": "Extra spicy"
+    },
+    {
+        "order_id": "ORD25711",
+        "user_id": "USR3698",
+        "restaurant_id": "RES576",
+        "status": "PLACED",
+        "created_at": "2025-08-18T13:59:26.516995",
+        "delivered_at": "2025-08-18T14:20:26.516995",
+        "amount": 358.27,
+        "currency": "EGP",
+        "payment_method": "wallet",
+        "items": [
+            {
+                "item_id": "ITM864",
+                "name": "sense",
+                "quantity": 2,
+                "price": 20.0
+            },
+            {
+                "item_id": "ITM949",
+                "name": "over",
+                "quantity": 1,
+                "price": 16.44
+            },
+            {
+                "item_id": "ITM582",
+                "name": "try",
+                "quantity": 3,
+                "price": 24.81
+            }
+        ],
+        "delivery_address": "6344 Fields Estates\nLake Allison, NE 04055",
+        "notes": "No onions please"
+    }
+]

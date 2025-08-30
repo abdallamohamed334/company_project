@@ -1,0 +1,107 @@
+[0m10:08:18.237459 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D60C32A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D61C6C190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D61D8FC50>]}
+
+
+============================== 10:08:18.253757 | 0265a4c1-d50d-49e0-80e5-8df4632077e5 ==============================
+[0m10:08:18.253757 [info ] [MainThread]: Running with dbt=1.9.4
+[0m10:08:18.256197 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'profiles_dir': 'C:\\Users\\talla\\.dbt', 'log_path': 'logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'invocation_command': 'dbt init', 'static_parser': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m10:08:32.445084 [debug] [MainThread]: Starter project path: C:\Users\talla\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m10:08:32.496235 [info ] [MainThread]: 
+Your new dbt project "shop" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:08:32.498850 [info ] [MainThread]: Setting up your profile.
+[0m10:09:02.810740 [info ] [MainThread]: Profile shop written to C:\Users\talla\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m10:09:02.814123 [debug] [MainThread]: Command `dbt init` succeeded at 10:09:02.813720 after 45.19 seconds
+[0m10:09:02.815648 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D61E2ED70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D61E4C950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D61BC3DF0>]}
+[0m10:09:02.816700 [debug] [MainThread]: Flushing usage events
+[0m10:09:03.740912 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:23:03.231703 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A030932A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A03195C190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A031A83C50>]}
+
+
+============================== 10:23:03.244113 | b03a625b-a228-49a0-bca1-ff42547ade2e ==============================
+[0m10:23:03.244113 [info ] [MainThread]: Running with dbt=1.9.4
+[0m10:23:03.246536 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'debug': 'False', 'log_path': 'logs', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\talla\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt debug', 'log_format': 'default', 'introspect': 'True', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m10:23:03.306746 [info ] [MainThread]: dbt version: 1.9.4
+[0m10:23:03.309689 [info ] [MainThread]: python version: 3.13.3
+[0m10:23:03.311253 [info ] [MainThread]: python path: C:\Users\talla\AppData\Local\Programs\Python\Python313\python.exe
+[0m10:23:03.312760 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m10:23:03.518958 [info ] [MainThread]: Using profiles dir at C:\Users\talla\.dbt
+[0m10:23:03.520740 [info ] [MainThread]: Using profiles.yml file at C:\Users\talla\.dbt\profiles.yml
+[0m10:23:03.522327 [info ] [MainThread]: Using dbt_project.yml file at E:\company_project\transformation_data\dbt_project.yml
+[0m10:23:03.524029 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m10:23:03.537194 [debug] [MainThread]: Command `dbt debug` failed at 10:23:03.536806 after 0.73 seconds
+[0m10:23:03.538442 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A031B1FA80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A031C7DC70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A031C505A0>]}
+[0m10:23:03.539667 [debug] [MainThread]: Flushing usage events
+[0m10:23:04.307361 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:24:39.957512 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016BA2C62A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016BA3C8C190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016BA3DB3C50>]}
+
+
+============================== 10:24:39.965909 | b04c89e7-22c4-4366-8306-46e1a50f0461 ==============================
+[0m10:24:39.965909 [info ] [MainThread]: Running with dbt=1.9.4
+[0m10:24:39.967799 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'version_check': 'True', 'profiles_dir': 'C:\\Users\\talla\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'invocation_command': 'dbt debug', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m10:24:40.023304 [info ] [MainThread]: dbt version: 1.9.4
+[0m10:24:40.024314 [info ] [MainThread]: python version: 3.13.3
+[0m10:24:40.025147 [info ] [MainThread]: python path: C:\Users\talla\AppData\Local\Programs\Python\Python313\python.exe
+[0m10:24:40.026143 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m10:24:40.165253 [info ] [MainThread]: Using profiles dir at C:\Users\talla\.dbt
+[0m10:24:40.166347 [info ] [MainThread]: Using profiles.yml file at C:\Users\talla\.dbt\profiles.yml
+[0m10:24:40.167119 [info ] [MainThread]: Using dbt_project.yml file at E:\company_project\transformation_data\dbt_project.yml
+[0m10:24:40.169906 [info ] [MainThread]: adapter type: postgres
+[0m10:24:40.170784 [info ] [MainThread]: adapter version: 1.9.0
+[0m10:24:40.172205 [info ] [MainThread]: Configuration:
+[0m10:24:40.173111 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:24:40.174040 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m10:24:40.174870 [info ] [MainThread]: Required dependencies:
+[0m10:24:40.175699 [debug] [MainThread]: Executing "git --help"
+[0m10:24:40.241297 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:24:40.242143 [debug] [MainThread]: STDERR: "b''"
+[0m10:24:40.243052 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:24:40.244129 [info ] [MainThread]: Connection:
+[0m10:24:40.245225 [info ] [MainThread]:   host: localhost
+[0m10:24:40.246030 [info ] [MainThread]:   port: 5432
+[0m10:24:40.247134 [info ] [MainThread]:   user: myuser
+[0m10:24:40.247936 [info ] [MainThread]:   database: mydb
+[0m10:24:40.249018 [info ] [MainThread]:   schema: public
+[0m10:24:40.251136 [info ] [MainThread]:   connect_timeout: 10
+[0m10:24:40.252086 [info ] [MainThread]:   role: None
+[0m10:24:40.253023 [info ] [MainThread]:   search_path: None
+[0m10:24:40.253819 [info ] [MainThread]:   keepalives_idle: 0
+[0m10:24:40.254578 [info ] [MainThread]:   sslmode: None
+[0m10:24:40.255316 [info ] [MainThread]:   sslcert: None
+[0m10:24:40.256538 [info ] [MainThread]:   sslkey: None
+[0m10:24:40.257591 [info ] [MainThread]:   sslrootcert: None
+[0m10:24:40.258484 [info ] [MainThread]:   application_name: dbt
+[0m10:24:40.259390 [info ] [MainThread]:   retries: 1
+[0m10:24:40.262415 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m10:24:41.154564 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m10:24:45.812006 [debug] [MainThread]: Using postgres connection "debug"
+[0m10:24:45.813270 [debug] [MainThread]: On debug: select 1 as id
+[0m10:24:45.814443 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:24:46.257178 [debug] [MainThread]: SQL status: SELECT 1 in 0.443 seconds
+[0m10:24:46.258532 [debug] [MainThread]: On debug: Close
+[0m10:24:46.259342 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m10:24:46.261517 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:24:46.262850 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <E:\company_project\transformation_data\dbt_project.yml> not found
+
+[0m10:24:46.264878 [debug] [MainThread]: Command `dbt debug` failed at 10:24:46.264649 after 6.72 seconds
+[0m10:24:46.265514 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:24:46.266243 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016BA52F50F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016BA500BE30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016BA4FE16A0>]}
+[0m10:24:46.267174 [debug] [MainThread]: Flushing usage events
+[0m10:24:47.036543 [debug] [MainThread]: An error was encountered while trying to flush usage events

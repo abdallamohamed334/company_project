@@ -1,0 +1,22 @@
+[2025-08-29T06:48:41.945+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-29T06:48:42.009+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: talabat_pipeline.generate_orders manual__2025-08-29T06:48:37.280053+00:00 [queued]>
+[2025-08-29T06:48:42.026+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: talabat_pipeline.generate_orders manual__2025-08-29T06:48:37.280053+00:00 [queued]>
+[2025-08-29T06:48:42.027+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-08-29T06:48:42.051+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): generate_orders> on 2025-08-29 06:48:37.280053+00:00
+[2025-08-29T06:48:42.070+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'talabat_pipeline', 'generate_orders', 'manual__2025-08-29T06:48:37.280053+00:00', '--job-id', '71', '--raw', '--subdir', 'DAGS_FOLDER/talabat_pipeline.py', '--cfg-path', '/tmp/tmpm3j23bt3']
+[2025-08-29T06:48:42.076+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=472) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-08-29T06:48:42.077+0000] {standard_task_runner.py:91} INFO - Job 71: Subtask generate_orders
+[2025-08-29T06:48:42.078+0000] {standard_task_runner.py:63} INFO - Started process 473 to run task
+[2025-08-29T06:48:42.183+0000] {task_command.py:426} INFO - Running <TaskInstance: talabat_pipeline.generate_orders manual__2025-08-29T06:48:37.280053+00:00 [running]> on host 40764990d640
+[2025-08-29T06:48:42.359+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='talabat_pipeline' AIRFLOW_CTX_TASK_ID='generate_orders' AIRFLOW_CTX_EXECUTION_DATE='2025-08-29T06:48:37.280053+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-29T06:48:37.280053+00:00'
+[2025-08-29T06:48:42.361+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-29T06:48:42.391+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-08-29T06:48:42.393+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/scripts/orders_gen.py /opt/***/output/orders.json']
+[2025-08-29T06:48:42.409+0000] {subprocess.py:86} INFO - Output:
+[2025-08-29T06:48:43.892+0000] {subprocess.py:93} INFO - ✅ orders.json generated at /opt/***/output/orders.json/orders.json
+[2025-08-29T06:48:43.946+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-08-29T06:48:43.949+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-29T06:48:44.013+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=talabat_pipeline, task_id=generate_orders, run_id=manual__2025-08-29T06:48:37.280053+00:00, execution_date=20250829T064837, start_date=20250829T064842, end_date=20250829T064844
+[2025-08-29T06:48:44.072+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-08-29T06:48:44.137+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-08-29T06:48:44.141+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

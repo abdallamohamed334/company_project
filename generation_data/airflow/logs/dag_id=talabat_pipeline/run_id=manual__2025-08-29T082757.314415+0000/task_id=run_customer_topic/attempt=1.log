@@ -1,0 +1,41 @@
+[2025-08-29T08:28:08.390+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-29T08:28:08.492+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: talabat_pipeline.run_customer_topic manual__2025-08-29T08:27:57.314415+00:00 [queued]>
+[2025-08-29T08:28:08.523+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: talabat_pipeline.run_customer_topic manual__2025-08-29T08:27:57.314415+00:00 [queued]>
+[2025-08-29T08:28:08.525+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-08-29T08:28:08.581+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): run_customer_topic> on 2025-08-29 08:27:57.314415+00:00
+[2025-08-29T08:28:08.605+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=1250) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-08-29T08:28:08.609+0000] {standard_task_runner.py:63} INFO - Started process 1251 to run task
+[2025-08-29T08:28:08.607+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'talabat_pipeline', 'run_customer_topic', 'manual__2025-08-29T08:27:57.314415+00:00', '--job-id', '190', '--raw', '--subdir', 'DAGS_FOLDER/talabat_pipeline.py', '--cfg-path', '/tmp/tmpuu8fqazv']
+[2025-08-29T08:28:08.618+0000] {standard_task_runner.py:91} INFO - Job 190: Subtask run_customer_topic
+[2025-08-29T08:28:08.798+0000] {task_command.py:426} INFO - Running <TaskInstance: talabat_pipeline.run_customer_topic manual__2025-08-29T08:27:57.314415+00:00 [running]> on host 3b6a2895a43f
+[2025-08-29T08:28:09.069+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='talabat_pipeline' AIRFLOW_CTX_TASK_ID='run_customer_topic' AIRFLOW_CTX_EXECUTION_DATE='2025-08-29T08:27:57.314415+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-29T08:27:57.314415+00:00'
+[2025-08-29T08:28:09.071+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-29T08:28:09.116+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-08-29T08:28:09.118+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/produce_data/customer_topic.py']
+[2025-08-29T08:28:09.135+0000] {subprocess.py:86} INFO - Output:
+[2025-08-29T08:28:10.689+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR6013
+[2025-08-29T08:28:10.690+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR5517
+[2025-08-29T08:28:10.692+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR5854
+[2025-08-29T08:28:10.694+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR7978
+[2025-08-29T08:28:10.701+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR1341
+[2025-08-29T08:28:10.703+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR4034
+[2025-08-29T08:28:10.709+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR7356
+[2025-08-29T08:28:10.711+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR8155
+[2025-08-29T08:28:10.712+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR5346
+[2025-08-29T08:28:10.713+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR5643
+[2025-08-29T08:28:10.715+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR2849
+[2025-08-29T08:28:10.719+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR3968
+[2025-08-29T08:28:10.725+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR7908
+[2025-08-29T08:28:10.773+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR2428
+[2025-08-29T08:28:10.794+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR2406
+[2025-08-29T08:28:10.822+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR1642
+[2025-08-29T08:28:10.829+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR8285
+[2025-08-29T08:28:10.854+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR4204
+[2025-08-29T08:28:10.857+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR1647
+[2025-08-29T08:28:10.859+0000] {subprocess.py:93} INFO - ✅ Sent customers: USR4919
+[2025-08-29T08:28:10.938+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-08-29T08:28:10.941+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-29T08:28:11.013+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=talabat_pipeline, task_id=run_customer_topic, run_id=manual__2025-08-29T08:27:57.314415+00:00, execution_date=20250829T082757, start_date=20250829T082808, end_date=20250829T082811
+[2025-08-29T08:28:11.093+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-08-29T08:28:11.186+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-08-29T08:28:11.189+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,44 @@
+[2025-08-29T08:04:50.671+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-29T08:04:50.735+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: talabat_pipeline.run_orders_topic manual__2025-08-29T07:58:45.913300+00:00 [queued]>
+[2025-08-29T08:04:50.751+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: talabat_pipeline.run_orders_topic manual__2025-08-29T07:58:45.913300+00:00 [queued]>
+[2025-08-29T08:04:50.752+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 2
+[2025-08-29T08:04:50.779+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): run_orders_topic> on 2025-08-29 07:58:45.913300+00:00
+[2025-08-29T08:04:50.806+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=627) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-08-29T08:04:50.802+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'talabat_pipeline', 'run_orders_topic', 'manual__2025-08-29T07:58:45.913300+00:00', '--job-id', '138', '--raw', '--subdir', 'DAGS_FOLDER/talabat_pipeline.py', '--cfg-path', '/tmp/tmp2i6hjde3']
+[2025-08-29T08:04:50.809+0000] {standard_task_runner.py:63} INFO - Started process 628 to run task
+[2025-08-29T08:04:50.809+0000] {standard_task_runner.py:91} INFO - Job 138: Subtask run_orders_topic
+[2025-08-29T08:04:50.925+0000] {task_command.py:426} INFO - Running <TaskInstance: talabat_pipeline.run_orders_topic manual__2025-08-29T07:58:45.913300+00:00 [running]> on host 3b6a2895a43f
+[2025-08-29T08:04:51.271+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='talabat_pipeline' AIRFLOW_CTX_TASK_ID='run_orders_topic' AIRFLOW_CTX_EXECUTION_DATE='2025-08-29T07:58:45.913300+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-29T07:58:45.913300+00:00'
+[2025-08-29T08:04:51.291+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-29T08:04:51.343+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-08-29T08:04:51.346+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/produce_data/order_topic_prod.py']
+[2025-08-29T08:04:51.371+0000] {subprocess.py:86} INFO - Output:
+[2025-08-29T08:05:53.117+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2025-08-29T08:05:53.121+0000] {subprocess.py:93} INFO -   File "/opt/***/produce_data/order_topic_prod.py", line 24, in <module>
+[2025-08-29T08:05:53.153+0000] {subprocess.py:93} INFO -     producer.send(
+[2025-08-29T08:05:53.156+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/kafka/producer/kafka.py", line 840, in send
+[2025-08-29T08:05:53.158+0000] {subprocess.py:93} INFO -     self._wait_on_metadata(topic, timer.timeout_ms)
+[2025-08-29T08:05:53.164+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/kafka/producer/kafka.py", line 964, in _wait_on_metadata
+[2025-08-29T08:05:53.172+0000] {subprocess.py:93} INFO -     raise Errors.KafkaTimeoutError(
+[2025-08-29T08:05:53.175+0000] {subprocess.py:93} INFO - kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Failed to update metadata after 60.0 secs.
+[2025-08-29T08:05:53.396+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2025-08-29T08:05:53.399+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-29T08:05:53.425+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2025-08-29T08:05:53.435+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=talabat_pipeline, task_id=run_orders_topic, run_id=manual__2025-08-29T07:58:45.913300+00:00, execution_date=20250829T075845, start_date=20250829T080450, end_date=20250829T080553
+[2025-08-29T08:05:53.464+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 138 for task run_orders_topic (Bash command failed. The command returned a non-zero exit code 1.; 628)
+[2025-08-29T08:05:53.506+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-08-29T08:05:53.558+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-08-29T08:05:53.578+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

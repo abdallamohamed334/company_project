@@ -1,0 +1,41 @@
+[2025-08-29T06:56:52.048+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-29T06:56:52.265+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: talabat_pipeline.run_customer_topic manual__2025-08-29T06:51:33.553074+00:00 [queued]>
+[2025-08-29T06:56:52.294+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: talabat_pipeline.run_customer_topic manual__2025-08-29T06:51:33.553074+00:00 [queued]>
+[2025-08-29T06:56:52.296+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 2
+[2025-08-29T06:56:52.386+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): run_customer_topic> on 2025-08-29 06:51:33.553074+00:00
+[2025-08-29T06:56:52.436+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=702) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-08-29T06:56:52.434+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'talabat_pipeline', 'run_customer_topic', 'manual__2025-08-29T06:51:33.553074+00:00', '--job-id', '93', '--raw', '--subdir', 'DAGS_FOLDER/talabat_pipeline.py', '--cfg-path', '/tmp/tmpwqaheqnl']
+[2025-08-29T06:56:52.438+0000] {standard_task_runner.py:63} INFO - Started process 703 to run task
+[2025-08-29T06:56:52.439+0000] {standard_task_runner.py:91} INFO - Job 93: Subtask run_customer_topic
+[2025-08-29T06:56:52.556+0000] {task_command.py:426} INFO - Running <TaskInstance: talabat_pipeline.run_customer_topic manual__2025-08-29T06:51:33.553074+00:00 [running]> on host 40764990d640
+[2025-08-29T06:56:52.851+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='talabat_pipeline' AIRFLOW_CTX_TASK_ID='run_customer_topic' AIRFLOW_CTX_EXECUTION_DATE='2025-08-29T06:51:33.553074+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-29T06:51:33.553074+00:00'
+[2025-08-29T06:56:52.853+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-29T06:56:52.960+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-08-29T06:56:52.967+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/produce_data/customer_topic.py']
+[2025-08-29T06:56:52.995+0000] {subprocess.py:86} INFO - Output:
+[2025-08-29T06:56:55.075+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2025-08-29T06:56:55.076+0000] {subprocess.py:93} INFO -   File "/opt/***/produce_data/customer_topic.py", line 11, in <module>
+[2025-08-29T06:56:55.080+0000] {subprocess.py:93} INFO -     with open(r'e:\company_project\generation_data\output\customers\customers.json', 'r', encoding='utf-8') as fp:
+[2025-08-29T06:56:55.081+0000] {subprocess.py:93} INFO -          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2025-08-29T06:56:55.083+0000] {subprocess.py:93} INFO - FileNotFoundError: [Errno 2] No such file or directory: 'e:\\company_project\\generation_data\\output\\customers\\customers.json'
+[2025-08-29T06:56:55.194+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2025-08-29T06:56:55.200+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-29T06:56:55.227+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2025-08-29T06:56:55.246+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=talabat_pipeline, task_id=run_customer_topic, run_id=manual__2025-08-29T06:51:33.553074+00:00, execution_date=20250829T065133, start_date=20250829T065652, end_date=20250829T065655
+[2025-08-29T06:56:55.278+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 93 for task run_customer_topic (Bash command failed. The command returned a non-zero exit code 1.; 703)
+[2025-08-29T06:56:55.297+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-08-29T06:56:55.343+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-08-29T06:56:55.351+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,1 @@
+docker exec -it generation_data-spark-master-1 spark-submit --master spark://spark-master:7077 --deploy-mode client --packages org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.0 /opt/bitnami/spark/jobs/order_to_hdfs.py

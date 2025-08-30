@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: public   # اسم مصدر البيانات (تقدر تغيره حسب قاعدة بياناتك)
+    tables:
+      - name: customers
+      - name: order_items
+      - name: orders
+      - name: payments
+      - name: tracking
+      - name: tracking_updates
+

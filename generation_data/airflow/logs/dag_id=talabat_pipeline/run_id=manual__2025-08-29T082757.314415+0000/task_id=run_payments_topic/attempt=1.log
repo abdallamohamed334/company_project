@@ -1,0 +1,36 @@
+[2025-08-29T08:28:19.266+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-29T08:28:19.332+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: talabat_pipeline.run_payments_topic manual__2025-08-29T08:27:57.314415+00:00 [queued]>
+[2025-08-29T08:28:19.355+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: talabat_pipeline.run_payments_topic manual__2025-08-29T08:27:57.314415+00:00 [queued]>
+[2025-08-29T08:28:19.356+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-08-29T08:28:19.385+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): run_payments_topic> on 2025-08-29 08:27:57.314415+00:00
+[2025-08-29T08:28:19.401+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=1267) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-08-29T08:28:19.404+0000] {standard_task_runner.py:63} INFO - Started process 1268 to run task
+[2025-08-29T08:28:19.400+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'talabat_pipeline', 'run_payments_topic', 'manual__2025-08-29T08:27:57.314415+00:00', '--job-id', '193', '--raw', '--subdir', 'DAGS_FOLDER/talabat_pipeline.py', '--cfg-path', '/tmp/tmposnn319g']
+[2025-08-29T08:28:19.407+0000] {standard_task_runner.py:91} INFO - Job 193: Subtask run_payments_topic
+[2025-08-29T08:28:19.518+0000] {task_command.py:426} INFO - Running <TaskInstance: talabat_pipeline.run_payments_topic manual__2025-08-29T08:27:57.314415+00:00 [running]> on host 3b6a2895a43f
+[2025-08-29T08:28:19.711+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='talabat_pipeline' AIRFLOW_CTX_TASK_ID='run_payments_topic' AIRFLOW_CTX_EXECUTION_DATE='2025-08-29T08:27:57.314415+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-29T08:27:57.314415+00:00'
+[2025-08-29T08:28:19.713+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-29T08:28:19.748+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-08-29T08:28:19.753+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/produce_data/payment_topic_prod.py']
+[2025-08-29T08:28:19.772+0000] {subprocess.py:86} INFO - Output:
+[2025-08-29T08:28:22.194+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY11177
+[2025-08-29T08:28:22.195+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY84894
+[2025-08-29T08:28:22.196+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY38633
+[2025-08-29T08:28:22.197+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY28680
+[2025-08-29T08:28:22.198+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY62503
+[2025-08-29T08:28:22.200+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY53785
+[2025-08-29T08:28:22.200+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY22140
+[2025-08-29T08:28:22.201+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY54756
+[2025-08-29T08:28:22.202+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY43268
+[2025-08-29T08:28:22.203+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY79471
+[2025-08-29T08:28:22.204+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY71028
+[2025-08-29T08:28:22.205+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY48328
+[2025-08-29T08:28:22.205+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY67153
+[2025-08-29T08:28:22.206+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY30702
+[2025-08-29T08:28:22.207+0000] {subprocess.py:93} INFO - ✅ Sent payments: PAY52287
+[2025-08-29T08:28:22.272+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-08-29T08:28:22.274+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-29T08:28:22.313+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=talabat_pipeline, task_id=run_payments_topic, run_id=manual__2025-08-29T08:27:57.314415+00:00, execution_date=20250829T082757, start_date=20250829T082819, end_date=20250829T082822
+[2025-08-29T08:28:22.358+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-08-29T08:28:22.385+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-08-29T08:28:22.388+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
